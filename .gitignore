@@ -103,3 +103,8 @@ dist
 # TernJS port file
 .tern-port
 /dive_0.13.1_linux_amd64.deb
+
+# Browser tests
+playwright-report/
+test-results/
+.env*
